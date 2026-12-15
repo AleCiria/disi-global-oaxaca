@@ -712,3 +712,9 @@ body p, body section li, body blockquote, body .note-box {
   text-align: justify;
   hyphens: none;
 }
+
+@media (max-width: 480px) {
+  body p, body section li, body blockquote, body .note-box {
+    text-align: left;
+  }
+}
