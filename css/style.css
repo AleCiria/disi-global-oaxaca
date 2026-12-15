@@ -1,16 +1,16 @@
 /* ==========================================================================
-   DISI Global Oaxaca — design system
+   DISI Global Oaxaca | design system
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  /* brand — grana cochinilla, the classic Oaxacan cochineal red */
+  /* brand, grana cochinilla, the classic Oaxacan cochineal red */
   --cochinilla:        #A31E3B;
   --cochinilla-dark:   #7A1530;
   --cochinilla-tint:   #F8E4E8;
 
-  /* Oaxaca-inspired accents — market walls, textiles */
+  /* Oaxaca-inspired accents, market walls, textiles */
   --terracotta:  #D9662C;
   --marigold:    #E8A930;
   --magenta:     #C5257F;
@@ -245,7 +245,7 @@ a:hover { color: var(--terracotta); }
 .hero-image-layer.is-visible { opacity: 1; }
 .hero-inner { position: relative; z-index: 3; max-width: 840px; margin: 0 auto; text-align: center; }
 
-/* animated, mouse-reactive color blobs — homepage hero only */
+/* animated, mouse-reactive color blobs, homepage hero only */
 .hero-blobs {
   position: absolute;
   inset: 0;
@@ -705,4 +705,10 @@ ul.checklist li::before {
   .facts-strip { grid-template-columns: 1fr; }
   .facts-strip .fact { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.12); }
   .footer-logo-link { width: 100%; justify-content: center; }
+}
+
+/* Justify prose without changing the alignment of navigation or headings. */
+body p, body section li, body blockquote, body .note-box {
+  text-align: justify;
+  hyphens: none;
 }
