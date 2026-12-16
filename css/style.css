@@ -761,7 +761,7 @@ body p, body section li, body blockquote, body .note-box {
 }
 .participant-table thead th { background: var(--cochinilla-dark); color: #fff; }
 .participant-table tbody tr:nth-child(even) { background: var(--cream); }
-.alphabetical-note { font-size: 0.95rem; margin: 16px 0 0; }
+.alphabetical-note { font-size: 0.95rem; margin: 0 0 16px; }
 @media (max-width: 480px) {
   .participant-table th, .participant-table td { padding: 8px 5px; font-size: 0.84rem; }
   .principle-list .card { column-gap: 10px; }
