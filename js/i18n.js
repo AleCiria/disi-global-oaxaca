@@ -407,7 +407,7 @@
     "Art history and curating": "Historia del arte y curaduría",
     "Art, bodily perception, and cognitive neuroscience": "Arte, percepción corporal y neurociencia cognitiva",
     "Independent": "Independiente",
-    "Juan Pablo Díaz González and Martha Gabriela Mendoza Camacho": "Juan Pablo Díaz González y Martha Gabriela Mendoza Camacho",
+    "Artist and academic": "Artista y académico",
     "Confirmed participants": "Participantes confirmados",
     "Confirmed invited participants": "Participantes invitados confirmados",
     "Name": "Nombre",
