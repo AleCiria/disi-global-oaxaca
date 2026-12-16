@@ -483,7 +483,9 @@
       }
       var original = attrOriginals.get(element);
       if (original.ariaLabel !== null) {
-        if (original.ariaLabel === 'Confirmed participants') {
+        if (original.ariaLabel === 'Explore the DISI Global Oaxaca network') {
+          element.setAttribute('aria-label', language === 'es' ? 'Explorar la red de DISI Global Oaxaca' : original.ariaLabel);
+        } else if (original.ariaLabel === 'Confirmed participants') {
           element.setAttribute('aria-label', language === 'es' ? 'Participantes confirmados' : original.ariaLabel);
         } else if (original.ariaLabel === 'Toggle menu') {
           element.setAttribute('aria-label', language === 'es' ? 'Abrir o cerrar menú' : original.ariaLabel);
