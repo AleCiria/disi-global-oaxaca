@@ -734,3 +734,34 @@ body p, body section li, body blockquote, body .note-box {
   .participant-table th, .participant-table td { padding: 8px 5px; font-size: 0.84rem; }
   .principle-list .card { column-gap: 10px; }
 }
+
+.home-edition-title { margin-top: 28px; }
+.program-components {
+  counter-reset: program-component;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  list-style: none;
+  margin: 20px 0 28px;
+  padding: 0;
+}
+.program-components li {
+  counter-increment: program-component;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--cream);
+}
+.program-components li::before {
+  content: counter(program-component, decimal-leading-zero);
+  color: var(--cochinilla-dark);
+  font-weight: 700;
+}
+.program-components p { margin: 0; }
+@media (max-width: 600px) {
+  .program-components { grid-template-columns: 1fr; }
+}

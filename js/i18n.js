@@ -416,7 +416,7 @@
     "Explore the confirmed participants of DISI Global Oaxaca.": "Conoce a las personas participantes confirmadas de DISI Global Oaxaca.",
     "Meet the confirmed participants and learn about their areas of work.": "Conoce a las personas participantes confirmadas y sus áreas de trabajo.",
     "The DISI Global Oaxaca program will be built from contributions and time for both projects.": "El programa de DISI Global Oaxaca se construirá a partir de las contribuciones y del tiempo de trabajo de ambos proyectos.",
-    ", we are excited to bring the DISI experience to Oaxaca, Mexico.": ", estamos muy entusiasmadas y esperamos recrear la experiencia DISI situada en Oaxaca, México.",
+    ", we are excited to bring the DISI experience to Oaxaca, Mexico.": " estamos muy entusiasmadas y esperamos recrear la experiencia DISI situada en Oaxaca, México.",
     "page.": ".",
     "section when preparing contributions.": "al preparar las contribuciones."
 });
@@ -432,6 +432,10 @@
   "Funding information will be updated on this page as new sponsorship agreements and partnerships are confirmed.": "Los acuerdos de financiamiento se actualizarán en esta página a medida que se confirmen nuevos patrocinios y colaboraciones.",
   "At the start of 2026, an exciting opportunity was announced to bring the DISI experience to more people around the world. DISI began in 2018 at the University of St Andrews in Scotland (United Kingdom), which hosted its first editions. In 2026, the institute moved to Hobart and William Smith Colleges in the Finger Lakes region of New York (United States). The Templeton World Charity Foundation funded two DISI Global gatherings, and this proposal was selected as one of them. After reviewing the submissions and noting the creativity, initiative, and excellence of the proposals from the DISI community, the DISI administrative team selected DISI Global Oaxaca for funding. As members of the": "Al inicio de 2026, se anunció una emocionante oportunidad para acercar la experiencia de DISI a más personas alrededor del mundo. DISI se ha llevado a cabo en la Universidad de St Andrews, en Escocia (Reino Unido), sede donde inició en 2018 y donde se realizó durante sus primeras ediciones. Más recientemente, en su edición de 2026, el instituto trasladó su sede a los Hobart and William Smith Colleges, ubicados en la región de Finger Lakes, en el estado de Nueva York (Estados Unidos). La Templeton World Charity Foundation brindó financiamiento para realizar dos encuentros de DISI Global, uno de los cuales fue otorgado a esta propuesta. Tras concluir la revisión de las postulaciones recibidas, destacando la creatividad, el impulso y la excelencia de las iniciativas presentadas por la comunidad DISI, el equipo administrativo de DISI seleccionó este proyecto, DISI Global Oaxaca, para recibir dicho financiamiento. Las personas que integramos el"
 });
+
+  descriptions["Meet the organizing team of DISI Global Oaxaca."] = "Conoce al equipo organizador de DISI Global Oaxaca.";
+
+  translations["Diverse Intelligences Summer Institute"] = "Instituto de Verano sobre Inteligencias Diversas";
 
   var originals = new WeakMap();
   var attrOriginals = new WeakMap();
