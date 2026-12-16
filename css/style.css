@@ -344,18 +344,24 @@ a:hover { color: var(--terracotta); }
   margin: 0 auto;
 }
 .pattern-strip, .footer-pattern { position: relative; }
-.greca-particle {
+.greca-connection {
   position: absolute;
-  top: 50%;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
   pointer-events: none;
   z-index: 4;
 }
+.greca-connection path {
+  fill: none;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 @media (prefers-reduced-motion: reduce) {
   .hero-image-layer, .page-hero-image-layer { transition: none; translate: none; }
-  .greca-particle { display: none; }
+  .greca-connection { display: none; }
 }
 .page-hero .container { position: relative; z-index: 2; }
 .page-hero .eyebrow { color: var(--marigold); }

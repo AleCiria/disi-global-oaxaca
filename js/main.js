@@ -120,45 +120,59 @@ document.addEventListener('DOMContentLoaded', function () {
   var grecaColors = ['#A31E3B', '#E8A930', '#D9662C', '#C5257F', '#1E4FA3'];
 
   document.querySelectorAll('.pattern-strip, .footer-pattern').forEach(function (strip) {
-    var lastBurst = 0;
+    var lastConnection = 0;
 
-    function burst(event) {
-      if (reduceMotion || Date.now() - lastBurst < 650) return;
-      lastBurst = Date.now();
+    function connect(event) {
+      var now = Date.now();
+      if (reduceMotion || now - lastConnection < 850) return;
       var bounds = strip.getBoundingClientRect();
-      if (!bounds.width) return;
-      var origin = event.clientX - bounds.left;
+      if (bounds.width < 100 || !bounds.height) return;
+      lastConnection = now;
+
+      var origin = Math.max(2, Math.min(bounds.width - 2, event.clientX - bounds.left));
       var tileWidth = bounds.height * 12.5;
       var step = tileWidth / grecaColors.length;
       var offset = (bounds.width - tileWidth) / 2;
       var index = Math.floor((origin - offset) / step);
       var direction = origin < bounds.width / 2 ? 1 : -1;
-      var neighbor = index + direction;
-      var target = Math.max(6, Math.min(bounds.width - 6, offset + (neighbor + 0.4) * step));
-      // Positive local Y points upward on the vertically mirrored footer.
+      var distance = Math.min(step * 5, bounds.width * 0.42);
+      var destination = Math.round((origin + direction * distance - offset) / step - 0.9);
+      var target = Math.max(2, Math.min(bounds.width - 2, offset + (destination + 0.9) * step));
+      var middle = bounds.height / 2;
 
-      for (var i = 0; i < 20; i++) {
-        var particle = document.createElement('span');
-        var spread = (target - origin) * 0.52 + (i % 5 - 2) * 3;
-        var hop = 6 + Math.floor(i / 5) * 2;
-        var color = (i + (index % grecaColors.length + grecaColors.length)) % grecaColors.length;
-        particle.className = 'greca-particle';
-        particle.setAttribute('aria-hidden', 'true');
-        particle.style.left = origin + 'px';
-        particle.style.backgroundColor = grecaColors[color];
-        strip.appendChild(particle);
-        var animation = particle.animate([
-          { transform: 'translate(-50%, -50%) scale(0.55)', opacity: 1 },
-          { transform: 'translate(' + spread + 'px,' + hop + 'px) scale(1.06)', opacity: 1, offset: 0.5 },
-          { transform: 'translate(' + (target - origin) + 'px,-50%) scale(0.4)', opacity: 0 }
-        ], { duration: 1650, delay: i * 5, easing: 'ease-in-out', fill: 'backwards' });
-        animation.onfinish = animation.oncancel = particle.remove.bind(particle);
-      }
+      var ns = 'http://www.w3.org/2000/svg';
+      var svg = document.createElementNS(ns, 'svg');
+      svg.setAttribute('class', 'greca-connection');
+      svg.setAttribute('aria-hidden', 'true');
+      svg.setAttribute('viewBox', '0 0 ' + bounds.width + ' ' + bounds.height);
+
+      // Make a stepped route that leaves and re-enters the strip at its midpoint.
+      var path = document.createElementNS(ns, 'path');
+      var delta = target - origin;
+      path.setAttribute('d', 'M ' + origin + ' ' + middle +
+        ' v 14 H ' + (origin + delta * 0.22) +
+        ' v 12 H ' + (origin + delta * 0.46) +
+        ' v -10 H ' + (origin + delta * 0.64) +
+        ' v 10 H ' + (origin + delta * 0.82) +
+        ' v -14 H ' + target + ' V ' + middle);
+      path.setAttribute('stroke', grecaColors[(index % grecaColors.length + grecaColors.length) % grecaColors.length]);
+      svg.appendChild(path);
+      strip.appendChild(svg);
+
+      var length = path.getTotalLength();
+      var dash = length + ' ' + (length + 1);
+      var animation = path.animate([
+        { strokeDasharray: dash, strokeDashoffset: length },
+        { strokeDasharray: dash, strokeDashoffset: 0, offset: 0.51 },
+        { strokeDasharray: dash, strokeDashoffset: 0, offset: 0.59 },
+        { strokeDasharray: dash, strokeDashoffset: -length, opacity: 0.85 }
+      ], { duration: 1950, easing: 'linear', fill: 'both' });
+      animation.onfinish = animation.oncancel = svg.remove.bind(svg);
     }
 
     strip.addEventListener('pointermove', function (event) {
-      if (event.pointerType !== 'touch') burst(event);
+      if (event.pointerType !== 'touch') connect(event);
     });
-    strip.addEventListener('pointerdown', burst);
+    strip.addEventListener('pointerdown', connect);
   });
 });
