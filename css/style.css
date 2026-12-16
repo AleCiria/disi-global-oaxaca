@@ -720,7 +720,7 @@ body p, body section li, body blockquote, body .note-box {
 }
 .principle-list .card-icon { grid-row: span 2; }
 .principle-list p { grid-column: 2; margin-bottom: 0; }
-.venue-logo { display: block; max-width: 100%; height: auto; margin-block: 16px; }
+.venue-logo { display: block; max-width: 100%; height: auto; margin: 0 auto 24px; }
 .participant-table { border-collapse: collapse; width: 100%; table-layout: fixed; overflow-wrap: anywhere; }
 .participant-table th, .participant-table td {
   border-bottom: 1px solid var(--line);

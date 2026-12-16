@@ -437,6 +437,10 @@
 
   translations["Diverse Intelligences Summer Institute"] = "Instituto de Verano sobre Inteligencias Diversas";
 
+  translations["The National School of Higher Studies (ENES), Oaxaca Unit, will host DISI Global Oaxaca."] = "La Escuela Nacional de Estudios Superiores (ENES) Unidad Oaxaca será la sede de DISI Global Oaxaca.";
+  translations["Address: Al Panteón Jdn. 01-951 518, San Agustín Yatareni, 68288 Oaxaca de Juárez, Oax."] = "Dirección: Al Panteón Jdn. 01-951 518, San Agustín Yatareni, 68288 Oaxaca de Juárez, Oax.";
+  translations["View the address in Google Maps"] = "Ver la dirección en Google Maps";
+
   var originals = new WeakMap();
   var attrOriginals = new WeakMap();
   var originalTitle = document.title;
