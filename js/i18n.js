@@ -354,6 +354,74 @@
 });
   descriptions["How to apply to become a DISI Global Oaxaca Fellow, eligibility, mentorship, application materials, and deadlines."] = "Cómo postularte para participar en DISI Global Oaxaca: requisitos, mentoría, documentos y fechas límite.";
 
+  Object.assign(translations, {
+    "DISI Global Oaxaca is an interdisciplinary event bringing together artists and researchers from fields including biology, anthropology, linguistics, ethnobiology, computer science, agroecology, and psychology. Its purpose is to create a DISI community committed to dialogue, experimentation, and intellectual risk taking. The community will consist of 20 to 30 participants who will develop two": "DISI Global Oaxaca es un evento interdisciplinario que reunirá a artistas y personas investigadoras de diversas disciplinas, como la biología, la antropología, la lingüística, la etnobiología, las ciencias de la computación, la agroecología y la psicología, entre otras. Su propósito será crear una comunidad DISI comprometida con el diálogo, la experimentación y el riesgo intelectual. Esta comunidad estará conformada por un grupo de 20 a 30 personas participantes que desarrollará colectivamente dos",
+    "projects": "proyectos",
+    ": one research project and one storytelling or artistic project. The": ": uno de investigación y otro de creación narrativa o artística. El",
+    "program": "programa",
+    "will include workshops, conversations, collaborative activities, and talks with people from different fields. Some activities will be open to the university community and the interested public.": "incluirá talleres, conversaciones, actividades colaborativas y charlas con personas de diferentes ámbitos. Algunas de estas actividades estarán abiertas a la comunidad universitaria y al público interesado.",
+    "The main objective of DISI Global Oaxaca is to collectively develop new conceptual and practical frameworks for understanding ecological and situated intelligence and to reflect critically on their social implications, including the potential to establish collective and adaptive relationships with local environments and the possibility of replicating these strategies in regions with different social and ecological conditions. DISI Global Oaxaca will be shaped collectively by participants' contributions. Their proposed activities will form part of the program. Proposals may take the form of a talk, a conversation, a workshop, a panel discussion, a practical activity, an artistic intervention, or another relevant format. Some topics relevant to this objective are presented on the": "El objetivo principal de DISI Global Oaxaca es desarrollar colectivamente nuevos marcos conceptuales y prácticos para comprender la inteligencia ecológica y situada, y reflexionar críticamente sobre sus implicaciones sociales, incluido el potencial de establecer relaciones colectivas y adaptativas con los entornos locales y la posibilidad de reproducir estas estrategias en otras regiones del mundo con condiciones sociales y ecológicas distintas. DISI Global Oaxaca se construirá colectivamente a partir de las aportaciones de las personas participantes. Las actividades que propongan formarán parte del programa. Cada propuesta podrá adoptar la forma de una conferencia, un conversatorio, un taller, una mesa de discusión, una actividad práctica, una intervención artística u otro formato que se considere pertinente. Algunos de los temas que se podrán abordar para alcanzar este objetivo se presentan en la página de",
+    "Projects": "Proyectos",
+    " page.": ".",
+    "General structure of DISI Global Oaxaca": "Estructura general de DISI Global Oaxaca",
+    "Learn more about DISI Global Oaxaca": "Conoce más sobre DISI Global Oaxaca",
+    "At the start of 2026, an exciting opportunity was announced to bring the experience of the": "Al inicio de 2026, se anunció una emocionante oportunidad para acercar la experiencia del",
+    "Diverse Intelligences Summer Institute (DISI)": "Diverse Intelligences Summer Institute (DISI)",
+    "to more people around the world. DISI began in 2018 at the University of St Andrews in Scotland (United Kingdom), which hosted its first editions. In 2026, the institute moved to Hobart and William Smith Colleges in the Finger Lakes region of New York (United States). The Templeton World Charity Foundation funded two DISI Global gatherings, and this proposal was selected as one of them. After reviewing the submissions and noting the creativity, initiative, and excellence of the proposals from the DISI community, the DISI administrative team selected DISI Global Oaxaca for funding. As members of the": "a más personas alrededor del mundo. DISI se ha llevado a cabo en la Universidad de St Andrews, en Escocia (Reino Unido), sede donde inició en 2018 y donde se realizó durante sus primeras ediciones. Más recientemente, en su edición de 2026, el instituto trasladó su sede a los Hobart and William Smith Colleges, ubicados en la región de Finger Lakes, en el estado de Nueva York (Estados Unidos). La Templeton World Charity Foundation brindó financiamiento para realizar dos encuentros de DISI Global, uno de los cuales fue otorgado a esta propuesta. Tras concluir la revisión de las postulaciones recibidas, destacando la creatividad, el impulso y la excelencia de las iniciativas presentadas por la comunidad DISI, el equipo administrativo de DISI seleccionó este proyecto, DISI Global Oaxaca, para recibir dicho financiamiento. Las personas que integramos el",
+    "organizing team": "equipo organizador",
+    " , we are excited to bring the DISI experience to Oaxaca, Mexico.": " estamos muy entusiasmadas y esperamos recrear la experiencia DISI situada en Oaxaca, México.",
+    "Read the full conceptual framework": "Lee el marco conceptual completo",
+    "Over the two weeks of DISI Global Oaxaca, artists and researchers from different disciplines will collaborate on two interdisciplinary projects: one research project and one storytelling or artistic project. These projects will be tangible outcomes of what participants explore during the event and will express a collective vision of new conceptual, practical, and sensory frameworks for understanding and experiencing ecological and situated intelligence.": "Durante las dos semanas de DISI Global Oaxaca, artistas e investigadores de distintas disciplinas desarrollarán mediante una colaboración interdisciplinaria dos proyectos: uno de investigación y otro de creación narrativa o artística. Estos proyectos serán el resultado concreto de las exploraciones que las personas participantes realicen durante el evento y plasmarán una visión colectiva de nuevos marcos conceptuales, prácticos y sensoriales para comprender y aprehender la inteligencia ecológica y situada.",
+    "Possible themes for the projects:": "Áreas temáticas que se podrán contemplar en los proyectos:",
+    "Research project": "Proyecto de investigación",
+    "All participants will develop an interdisciplinary research project with the aim of jointly writing a scientific article from a theoretical perspective, an empirical perspective, or both. The group will define a question and decide how to approach it, drawing on artistic perspectives and those of different disciplines.": "Todas las personas participantes desarrollarán un proyecto interdisciplinario de investigación con el objetivo de escribir conjuntamente un artículo científico con una perspectiva teórica y/o empírica. El grupo definirá una pregunta y elegirá cómo abordarla, reuniendo perspectivas artísticas y de diversas disciplinas.",
+    "Storytelling or artistic project": "Proyecto de creación narrativa o artística",
+    "All participants will work together on a storytelling or artistic project. Artists, researchers, and people from other fields will develop ideas through exchange, experimentation, and collaboration, with the aim of making an original and genuinely interdisciplinary contribution to contemporary art.": "Todas las personas participantes desarrollarán una creación narrativa o artística de forma colaborativa. Artistas, personas investigadoras y personas de otros ámbitos desarrollarán ideas mediante el intercambio, la experimentación y la colaboración con el objetivo de crear un proyecto que aporte al arte contemporáneo de una manera novedosa y genuinamente interdisciplinaria.",
+    "The DISI Global Oaxaca program will be built collectively around four components:": "El programa de DISI Global Oaxaca se construirá colectivamente y se organizará en torno a cuatro componentes:",
+    "Contributions from participants over the two weeks of the gathering.": "Las contribuciones de las personas participantes durante las dos semanas del encuentro.",
+    "Working time for the storytelling or artistic project.": "El tiempo de trabajo dedicado al proyecto de creación narrativa o artística.",
+    "Working time for the research project.": "El tiempo de trabajo dedicado al proyecto de investigación.",
+    "Contributions from invited guests.": "Las contribuciones de las personas invitadas.",
+    "Contributions may take the form of a talk, a conversation, a workshop, a panel discussion, a practical activity, an artistic intervention, or another format participants consider appropriate.": "Las contribuciones podrán adoptar la forma de una conferencia, un conversatorio, un taller, una mesa de discusión, una actividad práctica, una intervención artística u otro formato que las personas participantes consideren pertinente.",
+    "The DISI Global Oaxaca organizing team will review all proposals to put together a coherent, feasible program that takes into account the time, materials, and spaces available. In the spirit of collective work at DISI Global Oaxaca, we suggest using the themes in the": "Las personas que integramos el equipo organizador de DISI Global Oaxaca revisaremos todas las propuestas para integrar un programa coherente y viable, teniendo en cuenta el tiempo, los materiales y los espacios disponibles. En el espíritu del trabajo colectivo que busca promover DISI Global Oaxaca, sugerimos considerar los temas de la sección",
+    " section when preparing contributions.": " al preparar las contribuciones.",
+    "The program will be published on this page as soon as it is ready.": "En cuanto el programa esté listo, se publicará en esta página.",
+    "Venue": "Sede",
+    "The": "La",
+    "ENES": "ENES",
+    "Oaxaca Unit is part of UNAM and supports the comprehensive education of professionals. Through high quality teaching, relevant research, and collaboration with local and regional communities, it contributes to the University's core mission, educational development, and sustainable development in Oaxaca.": "Unidad Oaxaca, es un espacio académico de la UNAM que promueve la formación integral de profesionales. Mediante la docencia de calidad, la generación de conocimiento pertinente y la colaboración con comunidades locales y regionales, contribuye a las funciones sustantivas de la Universidad, al desarrollo educativo y al desarrollo sostenible de Oaxaca.",
+    "Accommodation": "Alojamiento",
+    "We thank ENES Unidad Oaxaca for providing the venue and actively contributing to the development of DISI Global Oaxaca.": "Agradecemos a la ENES Unidad Oaxaca por proporcionar el espacio para el encuentro y contribuir activamente al desarrollo de DISI Global Oaxaca.",
+    "Complex systems, ecology, and agroecology": "Sistemas complejos, ecología y agroecología",
+    "Autonomous robotics, embodied intelligence, and intuitive physics for robots": "Robótica autónoma, inteligencia corporizada y física intuitiva aplicada a robots",
+    "Cognitive robotics, embodied cognition, and AI": "Robótica cognitiva, cognición corporizada e IA",
+    "Computational neuroscience, group decision making, learning, and generalization": "Neurociencia computacional, toma de decisiones de grupos, aprendizaje y generalización",
+    "Machine learning, networks, and AI in the humanities": "Aprendizaje automático, redes e IA en humanidades",
+    "Social anthropology and biocultural heritage": "Antropología social y patrimonio biocultural",
+    "Biology, linguistics, and biocultural studies": "Biología, lingüística y bioculturalidad",
+    "Conservation and community participation": "Conservación y participación comunitaria",
+    "Visual art and ecology": "Arte visual y ecología",
+    "Artists and academics": "Artistas y académicos",
+    "Music and sound art": "Música, arte sonoro",
+    "Visual art": "Arte visual",
+    "Art history and curating": "Historia del arte y curaduría",
+    "Art, bodily perception, and cognitive neuroscience": "Arte, percepción corporal y neurociencia cognitiva",
+    "Independent": "Independiente",
+    "Juan Pablo Díaz González and Martha Gabriela Mendoza Camacho": "Juan Pablo Díaz González y Martha Gabriela Mendoza Camacho",
+    "Confirmed participants": "Participantes confirmados",
+    "Name": "Nombre",
+    "Institution": "Institución",
+    "Area": "Área",
+    "Explore the confirmed participants of DISI Global Oaxaca.": "Conoce a las personas participantes confirmadas de DISI Global Oaxaca.",
+    "Meet the confirmed participants and learn about their areas of work.": "Conoce a las personas participantes confirmadas y sus áreas de trabajo.",
+    "The DISI Global Oaxaca program will be built from contributions and time for both projects.": "El programa de DISI Global Oaxaca se construirá a partir de las contribuciones y del tiempo de trabajo de ambos proyectos.",
+    ", we are excited to bring the DISI experience to Oaxaca, Mexico.": ", estamos muy entusiasmadas y esperamos recrear la experiencia DISI situada en Oaxaca, México.",
+    "page.": ".",
+    "section when preparing contributions.": "al preparar las contribuciones."
+});
+  descriptions["Explore the confirmed participants of DISI Global Oaxaca."] = translations["Explore the confirmed participants of DISI Global Oaxaca."];
+  descriptions["The DISI Global Oaxaca program will be built from contributions and time for both projects."] = translations["The DISI Global Oaxaca program will be built from contributions and time for both projects."];
+
   var originals = new WeakMap();
   var attrOriginals = new WeakMap();
   var originalTitle = document.title;
@@ -374,7 +442,7 @@
       node.nodeValue = localizePlaceNames(original, language);
       return;
     }
-    var leading = original.match(/^\s*/)[0];
+    var leading = language === 'es' && trimmed === 'page.' ? '' : original.match(/^\s*/)[0];
     var trailing = original.match(/\s*$/)[0];
     node.nodeValue = language === 'es' ? leading + translations[trimmed] + trailing : localizePlaceNames(original, language);
   }
@@ -389,7 +457,9 @@
       }
       var original = attrOriginals.get(element);
       if (original.ariaLabel !== null) {
-        if (original.ariaLabel === 'Toggle menu') {
+        if (original.ariaLabel === 'Confirmed participants') {
+          element.setAttribute('aria-label', language === 'es' ? 'Participantes confirmados' : original.ariaLabel);
+        } else if (original.ariaLabel === 'Toggle menu') {
           element.setAttribute('aria-label', language === 'es' ? 'Abrir o cerrar menú' : original.ariaLabel);
         } else {
           element.setAttribute('aria-label', original.ariaLabel);

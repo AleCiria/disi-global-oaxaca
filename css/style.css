@@ -77,13 +77,6 @@ a:hover { color: var(--terracotta); }
   color: var(--cochinilla);
   margin-bottom: 0.9em;
 }
-.eyebrow::before {
-  content: "";
-  width: 22px;
-  height: 2px;
-  background: var(--cochinilla);
-  display: inline-block;
-}
 
 /* ---------------------------------- pattern strip ---------------------- */
 .pattern-strip {
@@ -339,8 +332,7 @@ a:hover { color: var(--terracotta); }
 .page-hero-image-layer.is-visible { opacity: 1; }
 .page-hero .container { position: relative; z-index: 2; }
 .page-hero .eyebrow { color: var(--marigold); }
-.page-hero .eyebrow::before { background: var(--marigold); }
-.page-hero p { color: rgba(255,255,255,0.85); max-width: 680px; }
+.page-hero p { color: rgba(255,255,255,0.85); }
 .page-hero h1 { color: #fff; }
 
 /* ---------------------------------- sections ------------------------------ */
@@ -348,7 +340,7 @@ section { padding: 70px 0; }
 .section-alt { background: var(--cream); }
 .section-tight { padding: 50px 0; }
 
-.lead-text { font-size: 1.12rem; max-width: 780px; }
+.lead-text { font-size: 1.12rem; }
 
 .grid {
   display: grid;
@@ -717,4 +709,28 @@ body p, body section li, body blockquote, body .note-box {
   body p, body section li, body blockquote, body .note-box {
     text-align: left;
   }
+}
+
+.hero p.lede { text-align: center; }
+.principle-list { display: grid; gap: 16px; }
+.principle-list .card {
+  display: grid;
+  grid-template-columns: fit-content(48px) minmax(0, 1fr);
+  column-gap: 16px;
+}
+.principle-list .card-icon { grid-row: span 2; }
+.principle-list p { grid-column: 2; margin-bottom: 0; }
+.venue-logo { display: block; max-width: 100%; height: auto; margin-block: 16px; }
+.participant-table { border-collapse: collapse; width: 100%; table-layout: fixed; overflow-wrap: anywhere; }
+.participant-table th, .participant-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+}
+.participant-table thead th { background: var(--cochinilla-dark); color: #fff; }
+.participant-table tbody tr:nth-child(even) { background: var(--cream); }
+@media (max-width: 480px) {
+  .participant-table th, .participant-table td { padding: 8px 5px; font-size: 0.84rem; }
+  .principle-list .card { column-gap: 10px; }
 }
