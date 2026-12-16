@@ -132,16 +132,14 @@ document.addEventListener('DOMContentLoaded', function () {
       var step = tileWidth / grecaColors.length;
       var offset = (bounds.width - tileWidth) / 2;
       var index = Math.floor((origin - offset) / step);
-      var flipped = strip.classList.contains('footer-pattern');
-      // The footer strip is mirrored vertically, including its particles.
-      var down = flipped ? -1 : 1;
+      // Positive local Y points upward on the vertically mirrored footer.
 
       for (var i = 0; i < 20; i++) {
         var particle = document.createElement('span');
         var neighbor = index + (i % 2 ? -1 : 1) * (2 + Math.floor(i / 2) % 5);
         var target = Math.max(6, Math.min(bounds.width - 6, offset + (neighbor + 0.28) * step));
         var spread = (target - origin) * (0.35 + Math.random() * 0.25);
-        var hop = down * (28 + Math.random() * 48);
+        var hop = 28 + Math.random() * 48;
         var color = (neighbor % grecaColors.length + grecaColors.length) % grecaColors.length;
         particle.className = 'greca-particle';
         particle.setAttribute('aria-hidden', 'true');
