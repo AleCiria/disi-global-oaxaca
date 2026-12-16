@@ -449,6 +449,9 @@
   "DISI Global Oaxaca will be hosted at the University Extension Unit of the National School of Higher Studies, Oaxaca Unit. We thank ENES Unidad Oaxaca for providing the venue and actively contributing to the development of DISI Global Oaxaca.": "DISI Global Oaxaca tendrá como sede la Unidad de Extensión Universitaria de la Escuela Nacional de Estudios Superiores, Unidad Oaxaca. Agradecemos a la ENES Unidad Oaxaca por proporcionar el espacio para el encuentro y contribuir activamente al desarrollo de DISI Global Oaxaca."
 });
 
+  translations["* The members of the organizing team are listed in alphabetical order."] = "* Las personas del equipo organizador están ordenadas alfabéticamente.";
+  translations["* Participants are listed in alphabetical order."] = "* Las personas participantes están ordenadas alfabéticamente.";
+
   var originals = new WeakMap();
   var attrOriginals = new WeakMap();
   var originalTitle = document.title;
