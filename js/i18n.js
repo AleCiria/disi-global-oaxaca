@@ -15,6 +15,7 @@
     'Home': 'Inicio',
     'About the Event': 'Sobre el evento',
     'Program': 'Programa',
+    'Schedule of activities': 'Programa de actividades',
     'Organizing Team': 'Equipo organizador',
     'Art': 'Arte',
     'Venue & Stay': 'Sede y estancia',
