@@ -123,7 +123,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var lastBurst = 0;
 
     function burst(event) {
-      if (reduceMotion || Date.now() - lastBurst < 300) return;
+      if (reduceMotion || Date.now() - lastBurst < 650) return;
       lastBurst = Date.now();
       var bounds = strip.getBoundingClientRect();
       if (!bounds.width) return;
@@ -133,14 +133,15 @@ document.addEventListener('DOMContentLoaded', function () {
       var offset = (bounds.width - tileWidth) / 2;
       var index = Math.floor((origin - offset) / step);
       var flipped = strip.classList.contains('footer-pattern');
-      var lift = flipped ? 1 : -1;
+      // The footer strip is mirrored vertically, including its particles.
+      var down = flipped ? -1 : 1;
 
       for (var i = 0; i < 20; i++) {
         var particle = document.createElement('span');
-        var neighbor = index + (i % 6 < 3 ? -1 : 1) * (1 + i % 3);
+        var neighbor = index + (i % 2 ? -1 : 1) * (2 + Math.floor(i / 2) % 5);
         var target = Math.max(6, Math.min(bounds.width - 6, offset + (neighbor + 0.28) * step));
-        var spread = (i % 2 ? 1 : -1) * (9 + Math.random() * 28);
-        var hop = lift * (13 + Math.random() * 35);
+        var spread = (target - origin) * (0.35 + Math.random() * 0.25);
+        var hop = down * (28 + Math.random() * 48);
         var color = (neighbor % grecaColors.length + grecaColors.length) % grecaColors.length;
         particle.className = 'greca-particle';
         particle.setAttribute('aria-hidden', 'true');
@@ -149,9 +150,9 @@ document.addEventListener('DOMContentLoaded', function () {
         strip.appendChild(particle);
         var animation = particle.animate([
           { transform: 'translate(-50%, -50%) scale(0.55)', opacity: 1 },
-          { transform: 'translate(' + spread + 'px,' + hop + 'px) scale(1.06)', opacity: 1, offset: 0.35 },
+          { transform: 'translate(' + spread + 'px,' + hop + 'px) scale(1.06)', opacity: 1, offset: 0.5 },
           { transform: 'translate(' + (target - origin) + 'px,-50%) scale(0.4)', opacity: 0 }
-        ], { duration: 720 + i * 11, easing: 'cubic-bezier(.18,.67,.32,1)' });
+        ], { duration: 1450 + i * 22, easing: 'ease-in-out' });
         animation.onfinish = animation.oncancel = particle.remove.bind(particle);
       }
     }
