@@ -132,15 +132,16 @@ document.addEventListener('DOMContentLoaded', function () {
       var step = tileWidth / grecaColors.length;
       var offset = (bounds.width - tileWidth) / 2;
       var index = Math.floor((origin - offset) / step);
+      var direction = origin < bounds.width / 2 ? 1 : -1;
+      var neighbor = index + direction;
+      var target = Math.max(6, Math.min(bounds.width - 6, offset + (neighbor + 0.4) * step));
       // Positive local Y points upward on the vertically mirrored footer.
 
       for (var i = 0; i < 20; i++) {
         var particle = document.createElement('span');
-        var neighbor = index + (i % 2 ? -1 : 1) * (2 + Math.floor(i / 2) % 5);
-        var target = Math.max(6, Math.min(bounds.width - 6, offset + (neighbor + 0.28) * step));
-        var spread = (target - origin) * (0.35 + Math.random() * 0.25);
-        var hop = 28 + Math.random() * 48;
-        var color = (neighbor % grecaColors.length + grecaColors.length) % grecaColors.length;
+        var spread = (target - origin) * 0.52 + (i % 5 - 2) * 3;
+        var hop = 6 + Math.floor(i / 5) * 2;
+        var color = (i + (index % grecaColors.length + grecaColors.length)) % grecaColors.length;
         particle.className = 'greca-particle';
         particle.setAttribute('aria-hidden', 'true');
         particle.style.left = origin + 'px';
@@ -150,7 +151,7 @@ document.addEventListener('DOMContentLoaded', function () {
           { transform: 'translate(-50%, -50%) scale(0.55)', opacity: 1 },
           { transform: 'translate(' + spread + 'px,' + hop + 'px) scale(1.06)', opacity: 1, offset: 0.5 },
           { transform: 'translate(' + (target - origin) + 'px,-50%) scale(0.4)', opacity: 0 }
-        ], { duration: 1450 + i * 22, easing: 'ease-in-out' });
+        ], { duration: 1650, delay: i * 5, easing: 'ease-in-out', fill: 'backwards' });
         animation.onfinish = animation.oncancel = particle.remove.bind(particle);
       }
     }
