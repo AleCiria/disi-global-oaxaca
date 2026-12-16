@@ -117,66 +117,48 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
-  document.querySelectorAll('.pattern-strip').forEach(function (strip) {
+  var grecaColors = ['#A31E3B', '#E8A930', '#D9662C', '#C5257F', '#1E4FA3'];
+
+  document.querySelectorAll('.pattern-strip, .footer-pattern').forEach(function (strip) {
+    var lastBurst = 0;
+
+    function burst(event) {
+      if (reduceMotion || Date.now() - lastBurst < 300) return;
+      lastBurst = Date.now();
+      var bounds = strip.getBoundingClientRect();
+      if (!bounds.width) return;
+      var origin = event.clientX - bounds.left;
+      var tileWidth = bounds.height * 12.5;
+      var step = tileWidth / grecaColors.length;
+      var offset = (bounds.width - tileWidth) / 2;
+      var index = Math.floor((origin - offset) / step);
+      var flipped = strip.classList.contains('footer-pattern');
+      var lift = flipped ? 1 : -1;
+
+      for (var i = 0; i < 20; i++) {
+        var particle = document.createElement('span');
+        var neighbor = index + (i % 6 < 3 ? -1 : 1) * (1 + i % 3);
+        var target = Math.max(6, Math.min(bounds.width - 6, offset + (neighbor + 0.28) * step));
+        var spread = (i % 2 ? 1 : -1) * (9 + Math.random() * 28);
+        var hop = lift * (13 + Math.random() * 35);
+        var color = (neighbor % grecaColors.length + grecaColors.length) % grecaColors.length;
+        particle.className = 'greca-particle';
+        particle.setAttribute('aria-hidden', 'true');
+        particle.style.left = origin + 'px';
+        particle.style.backgroundColor = grecaColors[color];
+        strip.appendChild(particle);
+        var animation = particle.animate([
+          { transform: 'translate(-50%, -50%) scale(0.55)', opacity: 1 },
+          { transform: 'translate(' + spread + 'px,' + hop + 'px) scale(1.06)', opacity: 1, offset: 0.35 },
+          { transform: 'translate(' + (target - origin) + 'px,-50%) scale(0.4)', opacity: 0 }
+        ], { duration: 720 + i * 11, easing: 'cubic-bezier(.18,.67,.32,1)' });
+        animation.onfinish = animation.oncancel = particle.remove.bind(particle);
+      }
+    }
+
     strip.addEventListener('pointermove', function (event) {
-      if (event.pointerType === 'touch') return;
-      strip.style.setProperty('--greca-x', event.clientX - strip.getBoundingClientRect().left + 'px');
-      strip.classList.add('is-lit');
+      if (event.pointerType !== 'touch') burst(event);
     });
-    strip.addEventListener('pointerleave', function () { strip.classList.remove('is-lit'); });
-  });
-
-  var network = document.querySelector('.hero-network');
-  if (!network) return;
-
-  var colors = ['#A31E3B', '#E8A930', '#D9662C', '#C5257F', '#1E4FA3'];
-  var points = [[18,14],[18,62],[49,76],[49,122],[120,44],[120,82],[120,106],[222,14],
-    [222,62],[191,76],[191,122],[40,38],[64,57],[76,100],[200,38],[176,57],[164,100]];
-  var frame = [[0,1],[1,2],[2,3],[3,6],[6,10],[10,9],[9,8],[8,7],[7,4],[4,0],[2,4],[4,9],[2,6],[6,9],[4,5],[5,6]];
-  var links = [[0,11],[1,11],[11,12],[12,4],[12,5],[12,2],[2,13],[3,13],[13,6],[13,5],
-    [7,14],[8,14],[14,15],[15,4],[15,5],[15,9],[9,16],[10,16],[16,5],[16,6]];
-
-  function graphic(name, attributes) {
-    var element = document.createElementNS('http://www.w3.org/2000/svg', name);
-    Object.keys(attributes).forEach(function (key) { element.setAttribute(key, attributes[key]); });
-    return element;
-  }
-
-  var svg = graphic('svg', { viewBox: '0 0 240 136', 'aria-hidden': 'true' });
-  function drawLine(pair, color, className) {
-    var a = points[pair[0]], b = points[pair[1]];
-    var line = graphic('line', { x1: a[0], y1: a[1], x2: b[0], y2: b[1], stroke: color, class: className });
-    svg.appendChild(line);
-    return line;
-  }
-  frame.forEach(function (pair) { drawLine(pair, 'white', 'network-frame'); });
-  var edges = links.map(function (pair, i) { return drawLine(pair, colors[i % colors.length], 'network-edge'); });
-  var nodes = points.map(function (point, i) {
-    var node = graphic('circle', { cx: point[0], cy: point[1], r: 3.5, fill: colors[i % colors.length], class: 'network-node' });
-    svg.appendChild(node);
-    return node;
-  });
-  network.appendChild(svg);
-  network.hidden = false;
-  var pinned = false;
-  function highlight(x, y) {
-    var active = points.map(function (point) {
-      return pinned || (x !== undefined && Math.hypot(point[0] - x, point[1] - y) < 45);
-    });
-    nodes.forEach(function (node, i) { node.classList.toggle('is-active', active[i]); });
-    edges.forEach(function (edge, i) {
-      edge.classList.toggle('is-active', active[links[i][0]] && active[links[i][1]]);
-    });
-  }
-  network.addEventListener('pointermove', function (event) {
-    if (event.pointerType === 'touch') return;
-    var bounds = svg.getBoundingClientRect();
-    highlight((event.clientX - bounds.left) * 240 / bounds.width, (event.clientY - bounds.top) * 136 / bounds.height);
-  });
-  network.addEventListener('pointerleave', function () { highlight(); });
-  network.addEventListener('click', function () {
-    pinned = !pinned;
-    network.setAttribute('aria-pressed', String(pinned));
-    highlight();
+    strip.addEventListener('pointerdown', burst);
   });
 });

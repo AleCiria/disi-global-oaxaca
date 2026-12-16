@@ -337,41 +337,25 @@ a:hover { color: var(--terracotta); }
   inset: -8px;
   transition: opacity 1.2s ease, translate 180ms ease-out;
 }
-.hero-network {
-  background: rgba(36, 26, 22, 0.38);
-  border: 1px solid rgba(255, 255, 255, 0.32);
-  border-radius: 8px;
-  padding: 4px 10px;
-  width: min(210px, 100%);
-  margin: 0 auto 12px;
-  cursor: pointer;
+.hero-logo-heading img {
+  display: block;
+  width: min(270px, 72vw);
+  height: auto;
+  margin: 0 auto;
 }
-.hero-network:not([hidden]) { display: block; }
-.hero-network:focus-visible { outline: 2px solid var(--marigold); outline-offset: 4px; }
-.hero-network svg { display: block; width: 100%; height: auto; }
-.network-frame { opacity: 0.55; stroke-width: 1; }
-.network-edge, .network-node { transition: opacity 180ms ease; }
-.network-node { opacity: 0.7; stroke: #fff; stroke-width: 0.65; }
-.network-edge { opacity: 0.23; stroke-width: 1.6; }
-.network-edge.is-active { opacity: 1; stroke-width: 2.8; }
-.network-node.is-active { opacity: 1; stroke-width: 1.7; }
-.pattern-strip { position: relative; }
-.pattern-strip::after {
-  content: "";
+.pattern-strip, .footer-pattern { position: relative; }
+.greca-particle {
   position: absolute;
-  inset: 0;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
   pointer-events: none;
-  background: inherit;
-  filter: saturate(1.45) brightness(1.2) drop-shadow(0 0 2px rgba(163,30,59,0.38));
-  mask-image: linear-gradient(90deg, transparent calc(var(--greca-x, 0px) - 90px), black var(--greca-x, 0px), transparent calc(var(--greca-x, 0px) + 90px));
-  opacity: 0;
-  transition: opacity 220ms ease;
+  z-index: 4;
 }
-.pattern-strip.is-lit::after { opacity: 1; }
 @media (prefers-reduced-motion: reduce) {
-  .hero-image-layer, .page-hero-image-layer, .network-edge,
-  .network-node, .pattern-strip::after { transition: none; }
-  .hero-image-layer, .page-hero-image-layer { translate: none; }
+  .hero-image-layer, .page-hero-image-layer { transition: none; translate: none; }
+  .greca-particle { display: none; }
 }
 .page-hero .container { position: relative; z-index: 2; }
 .page-hero .eyebrow { color: var(--marigold); }
@@ -642,8 +626,7 @@ ul.checklist li::before {
   padding: 30px 0 0;
   background: var(--paper);
 }
-.footer-logo-row::after {
-  content: "";
+.footer-pattern {
   display: block;
   height: 22px;
   margin-top: 28px;
