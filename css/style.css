@@ -56,7 +56,7 @@ h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 700; }
 h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); }
 h3 { font-size: 1.3rem; }
 
-p { margin: 0 0 1em; color: var(--ink-soft); }
+p { font-size: 1.12rem; margin: 0 0 1em; color: var(--ink-soft); }
 a { color: var(--cochinilla-dark); text-decoration-color: rgba(163,30,59,0.35); }
 a:hover { color: var(--terracotta); }
 
@@ -278,7 +278,7 @@ a:hover { color: var(--terracotta); }
 }
 
 .hero h1 { color: #fff; text-shadow: 0 2px 24px rgba(0,0,0,0.35); }
-.hero p.lede { color: rgba(255,255,255,0.88); font-size: 1.15rem; max-width: 620px; margin-left: auto; margin-right: auto; }
+.hero p.lede { color: rgba(255,255,255,0.88); max-width: 620px; margin-left: auto; margin-right: auto; }
 .hero .meta-row {
   display: flex;
   flex-wrap: wrap;
@@ -340,7 +340,6 @@ section { padding: 70px 0; }
 .section-alt { background: var(--cream); }
 .section-tight { padding: 50px 0; }
 
-.lead-text { font-size: 1.12rem; }
 
 .grid {
   display: grid;
@@ -509,7 +508,6 @@ ul.checklist li::before {
   display: block;
 }
 .profile-card p {
-  font-size: 0.92rem;
   margin-bottom: 0.9em;
 }
 .profile-links {
@@ -592,7 +590,7 @@ ul.checklist li::before {
   text-transform: uppercase;
   margin-bottom: 12px;
 }
-.footer-inner p { color: rgba(255,255,255,0.68); font-size: 0.92rem; }
+.footer-inner p { color: rgba(255,255,255,0.68); font-size: 1.12rem; }
 .footer-inner a { color: var(--marigold); }
 .footer-logo-row {
   max-width: none;
@@ -700,6 +698,8 @@ ul.checklist li::before {
 }
 
 /* Justify prose without changing the alignment of navigation or headings. */
+body section li, body blockquote, body .note-box { font-size: 1.12rem; }
+
 body p, body section li, body blockquote, body .note-box {
   text-align: justify;
   hyphens: none;
