@@ -634,19 +634,18 @@ ul.checklist li::before {
   opacity: 0.95;
   transform: scaleY(-1);
 }
-.footer-logo-link {
+.footer-logos {
+  --footer-logo-height: clamp(48px, 20vw, 96px);
   display: flex;
   align-items: center;
   justify-content: center;
-  width: min(100%, 460px);
-  max-width: 460px;
-  margin: 0 auto;
-  padding: 0 24px;
+  gap: clamp(12px, 4vw, 32px);
+  padding: 0 12px;
 }
 .footer-logo-link img {
   display: block;
-  width: min(100%, 420px);
-  max-height: 96px;
+  width: auto;
+  height: var(--footer-logo-height);
   object-fit: contain;
 }
 .footer-bottom {
