@@ -256,7 +256,7 @@
     '), National Autonomous University of Mexico (UNAM).': '), Universidad Nacional Autónoma de México (UNAM).',
     '), UNAM.': '), UNAM.',
     'Contact': 'Contacto',
-    'Organizing team: Gabriel Ramos-Fernández, Sandra E. Smith Aguilar, Alejandra Ciria & Mariana Gullco': 'Equipo organizador: Gabriel Ramos-Fernández, Sandra E. Smith Aguilar, Alejandra Ciria y Mariana Gullco',
+    'Organizing team: Alejandra Ciria, Gabriel Ramos-Fernández, Mariana Gullco & Sandra E. Smith Aguilar': 'Equipo organizador: Alejandra Ciria, Gabriel Ramos-Fernández, Mariana Gullco y Sandra E. Smith Aguilar',
     'Part of the DISI Network': 'Parte de la red DISI',
     'DISI Global Oaxaca is funded by the': 'DISI Global Oaxaca recibe financiamiento del',
     ', supported by the John Templeton Foundation and Templeton World Charity Foundation.': ', con el apoyo de la John Templeton Foundation y la Templeton World Charity Foundation.',
