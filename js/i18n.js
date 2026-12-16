@@ -452,6 +452,11 @@
   translations["* The members of the organizing team are listed in alphabetical order."] = "* Las personas del equipo organizador están ordenadas alfabéticamente.";
   translations["* Participants are listed in alphabetical order."] = "* Las personas participantes están ordenadas alfabéticamente.";
 
+  translations["DISI Global Oaxaca is organized by an independent visual artist and by researchers from UNAM’s Research Institute in Applied Mathematics and Systems (IIMAS) who participated in previous editions of DISI (2020–2024)."] = "DISI Global Oaxaca es organizado por una artista visual independiente y por participantes de versiones previas de DISI (2020-2024) e investigadores del Instituto de Investigaciones en Matemáticas Aplicadas y en Sistemas (IIMAS) de la UNAM.";
+  translations["Researcher · DISI participant (2021)"] = "Investigadora · Participante de DISI (2021)";
+  translations["Senior Researcher · DISI participant (2023) and DISI faculty (2025)"] = "Investigador titular · Participante de DISI (2023) y docente de DISI (2025)";
+  translations["Postdoctoral Researcher · DISI participant (2024)"] = "Investigadora posdoctoral · Participante de DISI (2024)";
+
   var originals = new WeakMap();
   var attrOriginals = new WeakMap();
   var originalTitle = document.title;
