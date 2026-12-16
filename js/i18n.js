@@ -409,6 +409,7 @@
     "Independent": "Independiente",
     "Juan Pablo Díaz González and Martha Gabriela Mendoza Camacho": "Juan Pablo Díaz González y Martha Gabriela Mendoza Camacho",
     "Confirmed participants": "Participantes confirmados",
+    "Confirmed invited participants": "Participantes invitados confirmados",
     "Name": "Nombre",
     "Institution": "Institución",
     "Area": "Área",
